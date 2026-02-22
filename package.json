@@ -1,0 +1,60 @@
+{
+  "name": "@bthn/codemode-local-executor",
+  "version": "0.1.0",
+  "description": "Local vm2-based executor for @cloudflare/codemode — runs LLM-generated TypeScript in an isolated sandbox",
+  "author": "bthn",
+  "license": "MIT",
+  "homepage": "https://github.com/BatuhanK/codemode-local-executor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BatuhanK/codemode-local-executor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BatuhanK/codemode-local-executor/issues"
+  },
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm run typecheck"
+  },
+  "keywords": [
+    "codemode",
+    "cloudflare",
+    "executor",
+    "vm2",
+    "sandbox",
+    "typescript"
+  ],
+  "peerDependencies": {
+    "@cloudflare/codemode": "*"
+  },
+  "dependencies": {
+    "vm2": "^3.9.19"
+  },
+  "devDependencies": {
+    "@cloudflare/codemode": "latest",
+    "@types/node": "^22.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
