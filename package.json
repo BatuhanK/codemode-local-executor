@@ -1,6 +1,6 @@
 {
   "name": "@bthn/codemode-local-executor",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Local vm2-based executor for @cloudflare/codemode — runs LLM-generated TypeScript in an isolated sandbox",
   "author": "bthn",
   "license": "MIT",
